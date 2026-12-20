@@ -1,0 +1,6 @@
+import os
+LINE='HELLO DEAR THIS IS MOM. HOW DO I STOP SHOUTING. ALSO THE CAT SAYS HI. SENT FROM MY PHONE??'
+out=os.environ.get("MAKEFUN_OUTPUT_DIR","/output")
+os.makedirs(out,exist_ok=True)
+open(os.path.join(out,"entry.txt"),"w").write(LINE+"\n")
+print(LINE)
